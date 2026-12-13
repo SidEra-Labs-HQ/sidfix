@@ -112,6 +112,16 @@ If an error cost you an hour, it's worth five minutes to save the next person th
 
 Each entry lists regular expressions that recognise the error, plus real examples of it. SidFix strips colour codes from your output, scores every entry (patterns matched first, then how much of the text they cover, so specific beats vague), and shows the best one. Named groups in a pattern, like the port number, are filled into the fix you see.
 
+## Limitations
+
+SidFix is an early prototype (v0.1). Be aware that:
+
+- 78 entries is a start, not coverage. Most errors you hit won't have an entry yet.
+- Some example error text was written from memory, not pasted from a real run. If an entry's wording doesn't match what your tool prints, please open an issue or a PR.
+- Matching uses regular expressions. If a tool rewords its error in a new version, the entry stops matching until someone adds the new wording.
+- Entries are English only.
+- `--ai` answers are unreviewed guesses from whatever model you point it at.
+
 ## Part of SidEra Labs
 
 SidFix is built by [SidEra Labs](https://sidera-labs-hq.github.io/), an independent lab making open-source tools that are useful with or without AI. MIT licensed.

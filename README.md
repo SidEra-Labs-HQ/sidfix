@@ -124,4 +124,4 @@ SidFix is an early prototype (v0.1). Be aware that:
 
 ## Part of SidEra Labs
 
-SidFix is built by [SidEra Labs](https://sidera-labs-hq.github.io/), an independent lab making open-source tools that are useful with or without AI. MIT licensed.
+SidFix is built by [SidEra Labs](https://sidera-labs-hq.github.io/), an independent lab making open-source tools that are useful with or without AI, alongside [SidCheck](https://github.com/SidEra-Labs-HQ/sidcheck) and [SidGuard](https://github.com/SidEra-Labs-HQ/sidguard). More on the [SidFix page](https://sidera-labs-hq.github.io/projects/sidfix/). MIT licensed.

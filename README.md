@@ -48,7 +48,7 @@ curl -fsSL https://raw.githubusercontent.com/SidEra-Labs-HQ/sidfix/main/scripts/
 irm https://raw.githubusercontent.com/SidEra-Labs-HQ/sidfix/main/scripts/install.ps1 | iex
 ```
 
-Or with Rust: `cargo install sidfix`.
+Or with Rust: `cargo install --git https://github.com/SidEra-Labs-HQ/sidfix`.
 
 ## Use it
 
